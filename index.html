@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bettina &amp; Cie — Produits artisanaux | Vieux-Aylmer, Gatineau</title>
+  <meta name="description" content="Bettina & Cie — savons et soins corporels faits main, cadeaux de créateurs locaux et ateliers de fabrication de savon au 105, rue Principale, Vieux-Aylmer (Gatineau). Handmade soaps, local maker gifts and soap-making workshops in Old Aylmer.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧼</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream:   '#F7F1E6',
+            parch:   '#EFE6D3',
+            ink:     '#3A2E28',
+            wine:    '#6E1F2C',
+            winedeep:'#54101B',
+            gold:    '#B99550',
+            goldlt:  '#D9C08C'
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'serif'],
+            body: ['Jost', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Jost', sans-serif; }
+    .hero-img { background-image: linear-gradient(to bottom, rgba(42,24,18,.6), rgba(42,24,18,.45) 55%, rgba(42,24,18,.8)), url('images/bettina-basket.jpg'); background-size: cover; background-position: center 55%; }
+    .gift-img { background-image: url('images/bettina-shelf.jpg'); background-size: cover; background-position: center; }
+    .divider-leaf::before, .divider-leaf::after { content:''; flex:1; height:1px; background: currentColor; opacity:.35; }
+  </style>
+</head>
+<body class="bg-cream text-ink antialiased">
+
+  <!-- ===== Header ===== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-cream/95 backdrop-blur border-b border-gold/30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+      <a href="#accueil" class="flex items-center gap-2">
+        <span class="text-gold text-xl leading-none">❧</span>
+        <span class="font-display text-2xl tracking-[0.18em] font-semibold">BETTINA <span class="text-wine">&amp;</span> CIE</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm uppercase tracking-widest">
+        <a href="#savonnerie" class="hover:text-wine transition" data-fr="Savonnerie" data-en="Soaps &amp; Care">Savonnerie</a>
+        <a href="#createurs" class="hover:text-wine transition" data-fr="Créateurs" data-en="Makers">Créateurs</a>
+        <a href="#ateliers" class="hover:text-wine transition" data-fr="Ateliers" data-en="Workshops">Ateliers</a>
+        <a href="#infos" class="hover:text-wine transition" data-fr="Infos" data-en="Visit">Infos</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button id="langToggle" class="border border-ink/30 rounded-full px-3 py-1 text-xs font-semibold tracking-widest hover:border-wine hover:text-wine transition" aria-label="Switch language">EN</button>
+        <a href="tel:+18736609701" class="hidden sm:inline-block bg-wine hover:bg-winedeep text-cream text-xs font-semibold tracking-widest uppercase rounded-full px-4 py-2 transition" data-fr="☎ 873-660-9701" data-en="☎ 873-660-9701">☎ 873-660-9701</a>
+        <button id="menuBtn" class="md:hidden text-2xl leading-none" aria-label="Menu">☰</button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-cream border-t border-gold/30 px-6 py-4 flex flex-col gap-4 text-sm uppercase tracking-widest">
+      <a href="#savonnerie" data-fr="Savonnerie" data-en="Soaps &amp; Care">Savonnerie</a>
+      <a href="#createurs" data-fr="Créateurs" data-en="Makers">Créateurs</a>
+      <a href="#ateliers" data-fr="Ateliers" data-en="Workshops">Ateliers</a>
+      <a href="#infos" data-fr="Infos" data-en="Visit">Infos</a>
+      <a href="tel:+18736609701" class="text-wine font-semibold">☎ 873-660-9701</a>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section id="accueil" class="hero-img min-h-[92vh] flex items-center justify-center text-center text-cream pt-16">
+    <div class="max-w-3xl px-6 py-24">
+      <p class="text-goldlt tracking-[0.35em] uppercase text-sm mb-4" data-fr="Boutique-atelier · Vieux-Aylmer" data-en="Boutique &amp; workshop · Old Aylmer">Boutique-atelier · Vieux-Aylmer</p>
+      <h1 class="font-display text-5xl sm:text-6xl md:text-7xl font-medium leading-tight mb-6" data-fr="Produits artisanaux, faits avec cœur" data-en="Handmade goods, crafted with heart">Produits artisanaux, faits avec cœur</h1>
+      <p class="text-lg sm:text-xl text-cream/90 font-light mb-10" data-fr="Savons et soins corporels fabriqués sur place, cadeaux de créateurs locaux et canadiens, et ateliers de fabrication de savon — au 105, rue Principale, Gatineau (secteur Aylmer)." data-en="Soaps and body care made in-house, gifts from local and Canadian makers, and hands-on soap-making workshops — at 105, rue Principale, Gatineau (Aylmer sector).">Savons et soins corporels fabriqués sur place, cadeaux de créateurs locaux et canadiens, et ateliers de fabrication de savon — au 105, rue Principale, Gatineau (secteur Aylmer).</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#ateliers" class="bg-gold hover:bg-goldlt text-winedeep font-semibold uppercase tracking-widest text-sm rounded-full px-8 py-3 transition" data-fr="Réserver un atelier" data-en="Book a workshop">Réserver un atelier</a>
+        <a href="#infos" class="border border-cream/70 hover:bg-cream hover:text-ink font-semibold uppercase tracking-widest text-sm rounded-full px-8 py-3 transition" data-fr="Nous visiter" data-en="Visit us">Nous visiter</a>
+      </div>
+      <p class="mt-12 tracking-[0.3em] uppercase text-xs text-cream/80" data-fr="Soins corporels · Maison · Bien-être" data-en="Body care · Home · Well-being">Soins corporels · Maison · Bien-être</p>
+    </div>
+  </section>
+
+  <!-- ===== Pillars ===== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-20">
+    <div class="text-center mb-14">
+      <p class="divider-leaf flex items-center gap-4 justify-center text-gold max-w-xs mx-auto mb-4"><span class="text-xl">❧</span></p>
+      <h2 class="font-display text-4xl sm:text-5xl font-medium" data-fr="Deux univers, une même passion" data-en="Two worlds, one shared passion">Deux univers, une même passion</h2>
+      <p class="mt-4 text-ink/70 max-w-2xl mx-auto font-light" data-fr="Chez Bettina &amp; Cie, chaque création artisanale est une invitation à ralentir et à profiter des petits plaisirs du quotidien." data-en="At Bettina &amp; Cie, every handcrafted creation is an invitation to slow down and appreciate life’s little moments.">Chez Bettina &amp; Cie, chaque création artisanale est une invitation à ralentir et à profiter des petits plaisirs du quotidien.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Card 1 -->
+      <div id="savonnerie" class="bg-white rounded-2xl shadow-sm border border-gold/20 overflow-hidden hover:shadow-lg transition scroll-mt-24">
+        <div class="h-56 bg-cover bg-center" style="background-image:url('images/bettina-shelf.jpg')"></div>
+        <div class="p-7">
+          <p class="text-wine text-xs font-semibold tracking-[0.25em] uppercase mb-2" data-fr="Fabriqué sur place" data-en="Made in-house">Fabriqué sur place</p>
+          <h3 class="font-display text-2xl font-semibold mb-3" data-fr="Savonnerie &amp; Soins" data-en="Soaps &amp; Body Care">Savonnerie &amp; Soins</h3>
+          <p class="text-ink/70 font-light text-sm leading-relaxed" data-fr="Savons, shampoings en barre, gels douche, lotions mains &amp; corps, sels de bain et parfums d’ambiance — fabriqués en petits lots, avec des ingrédients doux et naturels." data-en="Soaps, shampoo bars, shower gels, hand &amp; body lotions, bath salts and ambiance mists — crafted in small batches with gentle, natural ingredients.">Savons, shampoings en barre, gels douche, lotions mains &amp; corps, sels de bain et parfums d’ambiance — fabriqués en petits lots, avec des ingrédients doux et naturels.</p>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div id="createurs" class="bg-white rounded-2xl shadow-sm border border-gold/20 overflow-hidden hover:shadow-lg transition scroll-mt-24">
+        <div class="h-56 bg-wine flex items-center justify-center">
+          <span class="text-6xl">🎁</span>
+        </div>
+        <div class="p-7">
+          <p class="text-wine text-xs font-semibold tracking-[0.25em] uppercase mb-2" data-fr="Cadeaux faits main" data-en="Handmade gifts">Cadeaux faits main</p>
+          <h3 class="font-display text-2xl font-semibold mb-3" data-fr="Créateurs locaux &amp; canadiens" data-en="Local &amp; Canadian Makers">Créateurs locaux &amp; canadiens</h3>
+          <p class="text-ink/70 font-light text-sm leading-relaxed" data-fr="Une sélection soignée d’artisans de la région et d’ailleurs au Canada : créations bien-être, articles pour la maison et trouvailles-cadeaux uniques que vous ne verrez pas ailleurs." data-en="A curated selection from regional artisans and makers across Canada: wellness creations, home goods and one-of-a-kind gift finds you won’t see anywhere else.">Une sélection soignée d’artisans de la région et d’ailleurs au Canada : créations bien-être, articles pour la maison et trouvailles-cadeaux uniques que vous ne verrez pas ailleurs.</p>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl shadow-sm border border-gold/20 overflow-hidden hover:shadow-lg transition">
+        <div class="h-56 bg-cover bg-center" style="background-image:url('images/bettina-basket.jpg')"></div>
+        <div class="p-7">
+          <p class="text-wine text-xs font-semibold tracking-[0.25em] uppercase mb-2" data-fr="Bubbles &amp; Tea" data-en="Bubbles &amp; Tea">Bubbles &amp; Tea</p>
+          <h3 class="font-display text-2xl font-semibold mb-3" data-fr="Ateliers de fabrication de savon" data-en="Soap-Making Workshops">Ateliers de fabrication de savon</h3>
+          <p class="text-ink/70 font-light text-sm leading-relaxed" data-fr="Des ateliers créatifs et relaxants à vivre entre amis, en famille ou entre collègues. Repartez avec vos propres créations — parfait aussi en cadeau !" data-en="Creative, relaxing workshops to enjoy with friends, family or coworkers. Leave with your own handmade creations — they make a great gift, too!">Des ateliers créatifs et relaxants à vivre entre amis, en famille ou entre collègues. Repartez avec vos propres créations — parfait aussi en cadeau !</p>
+          <a href="#ateliers" class="inline-block mt-4 text-wine font-semibold text-sm tracking-widest uppercase hover:underline" data-fr="Infos &amp; réservation →" data-en="Info &amp; booking →">Infos &amp; réservation →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Holiday gifts ===== -->
+  <section class="bg-winedeep text-cream">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-20 grid md:grid-cols-2 gap-12 items-center">
+      <div class="gift-img rounded-2xl h-80 md:h-[26rem] shadow-xl order-last md:order-first"></div>
+      <div>
+        <p class="text-goldlt tracking-[0.3em] uppercase text-sm mb-3" data-fr="Édition des Fêtes" data-en="Holiday Edition">Édition des Fêtes</p>
+        <h2 class="font-display text-4xl sm:text-5xl font-medium mb-6" data-fr="La saison des cadeaux est arrivée" data-en="Gift season is here">La saison des cadeaux est arrivée</h2>
+        <ul class="space-y-4 font-light text-cream/90">
+          <li class="flex gap-3"><span class="text-gold">✦</span><span data-fr="Paniers-cadeaux composés sur mesure avec nos savons et soins faits main" data-en="Custom gift baskets built from our handmade soaps and body care">Paniers-cadeaux composés sur mesure avec nos savons et soins faits main</span></li>
+          <li class="flex gap-3"><span class="text-gold">✦</span><span data-fr="Trouvailles de créateurs locaux pour des cadeaux qui ont une histoire" data-en="Local maker finds for gifts with a story behind them">Trouvailles de créateurs locaux pour des cadeaux qui ont une histoire</span></li>
+          <li class="flex gap-3"><span class="text-gold">✦</span><span data-fr="Offrez une expérience : atelier de fabrication de savon en cadeau" data-en="Give an experience: a soap-making workshop makes a memorable gift">Offrez une expérience : atelier de fabrication de savon en cadeau</span></li>
+        </ul>
+        <a href="#ateliers" class="inline-block mt-8 bg-gold hover:bg-goldlt text-winedeep font-semibold uppercase tracking-widest text-sm rounded-full px-8 py-3 transition" data-fr="Demander un panier ou un atelier" data-en="Ask about baskets &amp; workshops">Demander un panier ou un atelier</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Workshops + inquiry form ===== -->
+  <section id="ateliers" class="max-w-6xl mx-auto px-4 sm:px-6 py-20 scroll-mt-20">
+    <div class="grid md:grid-cols-2 gap-12">
+      <div>
+        <p class="text-wine tracking-[0.3em] uppercase text-sm mb-3" data-fr="Ateliers · Bubbles &amp; Tea" data-en="Workshops · Bubbles &amp; Tea">Ateliers · Bubbles &amp; Tea</p>
+        <h2 class="font-display text-4xl sm:text-5xl font-medium mb-6" data-fr="Créez votre propre savon" data-en="Make your own soap">Créez votre propre savon</h2>
+        <p class="text-ink/70 font-light leading-relaxed mb-6" data-fr="Dans notre boutique-atelier du Vieux-Aylmer, Bettina vous guide pas à pas dans la création de vos savons. Une activité parfaite pour les anniversaires, les sorties entre amis, les équipes de travail — ou simplement pour le plaisir d’apprendre." data-en="In our Old Aylmer boutique-atelier, Bettina guides you step by step through making your own soaps. A perfect activity for birthdays, friends’ outings, work teams — or simply for the joy of learning something new.">Dans notre boutique-atelier du Vieux-Aylmer, Bettina vous guide pas à pas dans la création de vos savons. Une activité parfaite pour les anniversaires, les sorties entre amis, les équipes de travail — ou simplement pour le plaisir d’apprendre.</p>
+        <div class="space-y-3 text-sm">
+          <p class="flex gap-3 items-start"><span class="text-gold text-lg">❧</span><span data-fr="Petits groupes — ambiance détendue, thé et bulles comprises" data-en="Small groups — relaxed vibe, tea and bubbles included">Petits groupes — ambiance détendue, thé et bulles comprises</span></p>
+          <p class="flex gap-3 items-start"><span class="text-gold text-lg">❧</span><span data-fr="Ateliers privés et de groupe sur demande" data-en="Private and group workshops on request">Ateliers privés et de groupe sur demande</span></p>
+          <p class="flex gap-3 items-start"><span class="text-gold text-lg">❧</span><span data-fr="Certificats-cadeaux disponibles en boutique" data-en="Gift certificates available in store">Certificats-cadeaux disponibles en boutique</span></p>
+        </div>
+        <p class="mt-8 text-ink/60 text-sm font-light" data-fr="Les dates sont annoncées sur nos réseaux — ou écrivez-nous directement avec le formulaire." data-en="Dates are announced on our socials — or reach out directly with the form.">Les dates sont annoncées sur nos réseaux — ou écrivez-nous directement avec le formulaire.</p>
+        <div class="flex gap-4 mt-4">
+          <a href="https://www.facebook.com/profile.php?id=61585990362816" target="_blank" rel="noopener" class="text-wine hover:underline text-sm font-semibold">Facebook</a>
+          <a href="https://www.instagram.com/bettina.cie" target="_blank" rel="noopener" class="text-wine hover:underline text-sm font-semibold">Instagram</a>
+        </div>
+      </div>
+
+      <!-- Inquiry form -->
+      <div class="bg-white rounded-2xl shadow-sm border border-gold/20 p-8">
+        <h3 class="font-display text-2xl font-semibold mb-1" data-fr="Demande d’atelier ou de cadeau" data-en="Workshop &amp; gift inquiry">Demande d’atelier ou de cadeau</h3>
+        <p class="text-ink/60 text-sm font-light mb-6" data-fr="Remplissez le formulaire — votre courriel s’ouvrira, prêt à envoyer." data-en="Fill in the form — your email app will open, ready to send.">Remplissez le formulaire — votre courriel s’ouvrira, prêt à envoyer.</p>
+        <form id="inquiryForm" class="space-y-4">
+          <div>
+            <label for="name" class="block text-xs font-semibold uppercase tracking-widest mb-1" data-fr="Nom" data-en="Name">Nom</label>
+            <input id="name" type="text" required class="w-full border border-ink/20 rounded-lg px-4 py-2.5 bg-cream/50 focus:outline-none focus:border-wine">
+          </div>
+          <div>
+            <label for="type" class="block text-xs font-semibold uppercase tracking-widest mb-1" data-fr="Type de demande" data-en="Inquiry type">Type de demande</label>
+            <select id="type" class="w-full border border-ink/20 rounded-lg px-4 py-2.5 bg-cream/50 focus:outline-none focus:border-wine">
+              <option data-fr="Atelier de groupe" data-en="Group workshop">Atelier de groupe</option>
+              <option data-fr="Atelier privé / événement" data-en="Private workshop / event">Atelier privé / événement</option>
+              <option data-fr="Panier-cadeau sur mesure" data-en="Custom gift basket">Panier-cadeau sur mesure</option>
+              <option data-fr="Certificat-cadeau" data-en="Gift certificate">Certificat-cadeau</option>
+              <option data-fr="Autre question" data-en="Other question">Autre question</option>
+            </select>
+          </div>
+          <div>
+            <label for="message" class="block text-xs font-semibold uppercase tracking-widest mb-1" data-fr="Message" data-en="Message">Message</label>
+            <textarea id="message" rows="4" required class="w-full border border-ink/20 rounded-lg px-4 py-2.5 bg-cream/50 focus:outline-none focus:border-wine" data-placeholder-fr="Nombre de personnes, dates souhaitées, idées de cadeaux…" data-placeholder-en="Group size, preferred dates, gift ideas…" placeholder="Nombre de personnes, dates souhaitées, idées de cadeaux…"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-wine hover:bg-winedeep text-cream font-semibold uppercase tracking-widest text-sm rounded-full px-8 py-3 transition" data-fr="Envoyer ma demande" data-en="Send my inquiry">Envoyer ma demande</button>
+          <p class="text-center text-xs text-ink/50 font-light" data-fr="Ou appelez-nous : 873-660-9701" data-en="Or give us a call: 873-660-9701">Ou appelez-nous : 873-660-9701</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Visit / Info ===== -->
+  <section id="infos" class="bg-parch scroll-mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-20">
+      <div class="text-center mb-12">
+        <h2 class="font-display text-4xl sm:text-5xl font-medium" data-fr="Venez nous voir" data-en="Come see us">Venez nous voir</h2>
+        <p class="mt-3 text-ink/70 font-light" data-fr="Au cœur du Vieux-Aylmer, à deux pas de la rue des artisans et des cafés." data-en="In the heart of Old Aylmer, steps from the neighbourhood’s cafés and artisan shops.">Au cœur du Vieux-Aylmer, à deux pas de la rue des artisans et des cafés.</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-10 items-stretch">
+        <div class="bg-white rounded-2xl border border-gold/20 shadow-sm p-8 flex flex-col justify-between">
+          <div>
+            <h3 class="font-display text-2xl font-semibold mb-4" data-fr="Heures d’ouverture" data-en="Opening hours">Heures d’ouverture</h3>
+            <table class="w-full text-sm font-light">
+              <tbody>
+                <tr class="border-b border-ink/10"><td class="py-2" data-fr="Lundi – Mardi" data-en="Monday – Tuesday">Lundi – Mardi</td><td class="py-2 text-right text-ink/60" data-fr="Fermé" data-en="Closed">Fermé</td></tr>
+                <tr class="border-b border-ink/10"><td class="py-2" data-fr="Mercredi – Jeudi" data-en="Wednesday – Thursday">Mercredi – Jeudi</td><td class="py-2 text-right" data-fr="10 h – 17 h" data-en="10 AM – 5 PM">10 h – 17 h</td></tr>
+                                <tr class="border-b border-ink/10"><td class="py-2" data-fr="Vendredi" data-en="Friday">Vendredi</td><td class="py-2 text-right" data-fr="10 h – 19 h" data-en="10 AM – 7 PM">10 h – 19 h</td></tr>
+                                <tr class="border-b border-ink/10"><td class="py-2" data-fr="Samedi" data-en="Saturday">Samedi</td><td class="py-2 text-right" data-fr="10 h – 17 h" data-en="10 AM – 5 PM">10 h – 17 h</td></tr>
+                                <tr><td class="py-2" data-fr="Dimanche" data-en="Sunday">Dimanche</td><td class="py-2 text-right" data-fr="11 h – 15 h" data-en="11 AM – 3 PM">11 h – 15 h</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="mt-8 space-y-3 text-sm">
+            <p class="flex gap-3"><span class="text-gold">📍</span><a class="hover:text-wine" href="https://maps.google.com/?q=105+rue+Principale,+Gatineau,+QC+J9H+3L9" target="_blank" rel="noopener">105, rue Principale, Gatineau (secteur Aylmer), QC J9H 3L9</a></p>
+            <p class="flex gap-3"><span class="text-gold">☎</span><a class="hover:text-wine" href="tel:+18736609701">873-660-9701</a></p>
+            <p class="flex gap-3"><span class="text-gold">✉</span><a class="hover:text-wine" href="mailto:bettinaetcie@gmail.com">bettinaetcie@gmail.com</a></p>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-gold/20 shadow-sm min-h-[22rem]">
+          <iframe title="Bettina & Cie — 105, rue Principale, Gatineau" src="https://www.google.com/maps?q=105%20rue%20Principale%2C%20Gatineau%2C%20QC%20J9H%203L9&output=embed" class="w-full h-full" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="bg-winedeep text-cream/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 text-center">
+      <p class="font-display text-2xl tracking-[0.2em] text-cream mb-2">BETTINA &amp; CIE</p>
+      <p class="text-xs tracking-[0.3em] uppercase mb-6" data-fr="Soins corporels · Maison · Bien-être" data-en="Body care · Home · Well-being">Soins corporels · Maison · Bien-être</p>
+      <div class="flex justify-center gap-6 text-sm mb-8">
+        <a href="https://www.facebook.com/profile.php?id=61585990362816" target="_blank" rel="noopener" class="hover:text-gold transition">Facebook</a>
+        <a href="https://www.instagram.com/bettina.cie" target="_blank" rel="noopener" class="hover:text-gold transition">Instagram</a>
+        <a href="mailto:bettinaetcie@gmail.com" class="hover:text-gold transition" data-fr="Courriel" data-en="Email">Courriel</a>
+      </div>
+      <p class="text-xs text-cream/50 font-light">© <span id="year"></span> Bettina &amp; Cie · 105, rue Principale, Gatineau, QC</p>
+      <p class="text-xs text-cream/40 font-light mt-2" data-fr="Site démo conçu par Jopism — jop@jopism.com" data-en="Demo site crafted by Jopism — jop@jopism.com">Site démo conçu par Jopism — jop@jopism.com</p>
+    </div>
+  </footer>
+
+  <script>
+    // ----- Language toggle -----
+    let lang = localStorage.getItem('bettina-lang') || 'fr';
+    const toggle = document.getElementById('langToggle');
+
+    function applyLang() {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-fr]').forEach(el => {
+        el.innerHTML = el.dataset[lang];
+      });
+      document.querySelectorAll('[data-placeholder-fr]').forEach(el => {
+        el.placeholder = lang === 'fr' ? el.dataset.placeholderFr : el.dataset.placeholderEn;
+      });
+      toggle.textContent = lang === 'fr' ? 'EN' : 'FR';
+    }
+    toggle.addEventListener('click', () => {
+      lang = lang === 'fr' ? 'en' : 'fr';
+      localStorage.setItem('bettina-lang', lang);
+      applyLang();
+    });
+    applyLang();
+
+    // ----- Mobile menu -----
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+    // ----- Inquiry form (mailto) -----
+    document.getElementById('inquiryForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const type = document.getElementById('type').value;
+      const msg = document.getElementById('message').value.trim();
+      const subject = (lang === 'fr' ? 'Demande — ' : 'Inquiry — ') + type + ' (' + name + ')';
+      const body = (lang === 'fr' ? 'Bonjour Bettina & Cie,' : 'Hello Bettina & Cie,') + '\n\n' + msg + '\n\n— ' + name;
+      window.location.href = 'mailto:bettinaetcie@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    });
+
+    // ----- Footer year -----
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
