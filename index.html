@@ -63,9 +63,9 @@
     }
   </script>
   <style>
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: var(--announcement-height, 0px); }
     body { font-family: 'Jost', sans-serif; }
-    .hero-img { background-image: linear-gradient(to bottom, rgba(42,24,18,.6), rgba(42,24,18,.45) 55%, rgba(42,24,18,.8)), url('images/bettina-basket.jpg'); background-size: cover; background-position: center 55%; }
+    .hero-img { background-image: linear-gradient(to bottom, rgba(42,24,18,.6), rgba(42,24,18,.45) 55%, rgba(42,24,18,.8)), url('images/bettina-basket.jpg'); background-size: cover; background-position: center 55%; padding-top: calc(4rem + var(--announcement-height, 0px)); }
     .gift-img { background-image: url('images/bettina-shelf.jpg'); background-size: cover; background-position: center; }
     .divider-leaf::before, .divider-leaf::after { content:''; flex:1; height:1px; background: currentColor; opacity:.35; }
   </style>
@@ -74,6 +74,12 @@
 
   <!-- ===== Header ===== -->
   <header class="fixed top-0 inset-x-0 z-50 bg-cream/95 backdrop-blur border-b border-gold/30">
+    <div id="site-announcement-bar" class="bg-winedeep text-cream px-4 py-2 text-sm" role="region" aria-label="Annonces" hidden>
+      <div class="max-w-6xl mx-auto flex items-center gap-4">
+        <p id="site-announcement-text" class="flex-1 text-center"></p>
+        <button type="button" id="site-announcement-close" class="text-xl leading-none px-1 hover:text-goldlt focus-visible:outline focus-visible:outline-2 focus-visible:outline-goldlt" aria-label="Fermer l’annonce">&times;</button>
+      </div>
+    </div>
     <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
       <a href="#accueil" class="flex items-center gap-3">
         <img src="images/bettina-logo.jpg" alt="Logo Bettina &amp; Cie" class="h-10 w-10 rounded-full shadow-sm">
@@ -304,6 +310,48 @@
     // ----- Language toggle -----
     let lang = localStorage.getItem('bettina-lang') || 'fr';
     const toggle = document.getElementById('langToggle');
+    const announcementBar = document.getElementById('site-announcement-bar');
+    const announcementText = document.getElementById('site-announcement-text');
+    const announcementClose = document.getElementById('site-announcement-close');
+    const announcements = [
+      {
+        id: 'holiday-hours-2026',
+        startDate: '2026-12-01',
+        endDate: '2026-12-27',
+        fr: 'Heures des Fêtes : ouvert les 21 et 22 déc. de 10 h à 17 h. <a class="text-goldlt underline font-semibold" href="#heures-fetes">Voir l’horaire complet</a>',
+        en: 'Holiday hours: Open Dec 21–22, 10 AM–5 PM. <a class="text-goldlt underline font-semibold" href="#heures-fetes">See full schedule</a>'
+      }
+    ];
+    let activeAnnouncement;
+
+    function renderAnnouncement() {
+      announcementBar.hidden = !activeAnnouncement;
+      if (activeAnnouncement) announcementText.innerHTML = activeAnnouncement[lang];
+      announcementBar.setAttribute('aria-label', lang === 'fr' ? 'Annonces' : 'Announcements');
+      announcementClose.setAttribute('aria-label', lang === 'fr' ? 'Fermer l’annonce' : 'Close announcement');
+    }
+
+    function updateAnnouncement() {
+      const now = new Date();
+      activeAnnouncement = announcements.find(item => {
+        const start = new Date(item.startDate + 'T00:00:00');
+        const end = new Date(item.endDate + 'T00:00:00');
+        end.setDate(end.getDate() + 1);
+        return now >= start && now < end && sessionStorage.getItem('dismissed_' + item.id) !== '1';
+      });
+      renderAnnouncement();
+      const tomorrow = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+      setTimeout(updateAnnouncement, tomorrow - now);
+    }
+
+    announcementClose.addEventListener('click', () => {
+      sessionStorage.setItem('dismissed_' + activeAnnouncement.id, '1');
+      activeAnnouncement = undefined;
+      renderAnnouncement();
+    });
+    new ResizeObserver(() => {
+      document.documentElement.style.setProperty('--announcement-height', announcementBar.offsetHeight + 'px');
+    }).observe(announcementBar);
 
     function applyLang() {
       document.documentElement.lang = lang;
@@ -314,6 +362,7 @@
         el.placeholder = lang === 'fr' ? el.dataset.placeholderFr : el.dataset.placeholderEn;
       });
       toggle.textContent = lang === 'fr' ? 'EN' : 'FR';
+      renderAnnouncement();
     }
     toggle.addEventListener('click', () => {
       lang = lang === 'fr' ? 'en' : 'fr';
@@ -321,6 +370,7 @@
       applyLang();
     });
     applyLang();
+    updateAnnouncement();
 
     // ----- Mobile menu -----
     const menuBtn = document.getElementById('menuBtn');
