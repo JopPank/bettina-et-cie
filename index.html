@@ -299,17 +299,8 @@
         <p class="mt-3 text-ink/70 font-light" data-fr="Au cœur du Vieux-Aylmer, à deux pas de la rue des artisans et des cafés." data-en="In the heart of Old Aylmer, steps from the neighbourhood’s cafés and artisan shops.">Au cœur du Vieux-Aylmer, à deux pas de la rue des artisans et des cafés.</p>
       </div>
       <div id="heures-fetes" class="mb-10 scroll-mt-24 bg-white rounded-2xl border border-gold/20 shadow-sm p-8">
-        <h3 class="font-display text-2xl font-semibold mb-4" data-fr="Heures des Fêtes" data-en="Holiday hours">Heures des Fêtes</h3>
-        <div class="grid md:grid-cols-2 gap-6 text-sm">
-          <div>
-            <h4 class="font-semibold text-wine mb-2" data-fr="Ouvertures spéciales" data-en="Special openings">Ouvertures spéciales</h4>
-            <p data-fr="Lundi et mardi 21–22 décembre 2026 : 10 h – 17 h" data-en="Monday and Tuesday, December 21–22, 2026: 10 AM – 5 PM">Lundi et mardi 21–22 décembre 2026 : 10 h – 17 h</p>
-          </div>
-          <div>
-            <h4 class="font-semibold text-wine mb-2" data-fr="Fermeture des Fêtes" data-en="Holiday closure">Fermeture des Fêtes</h4>
-            <p data-fr="Fermé du 23 décembre 2026 au 13 janvier 2027 inclus. Reprise des heures régulières le 14 janvier." data-en="Closed December 23, 2026 – January 13, 2027 inclusive. Regular hours resume January 14.">Fermé du 23 décembre 2026 au 13 janvier 2027 inclus. Reprise des heures régulières le 14 janvier.</p>
-          </div>
-        </div>
+        <h3 class="font-display text-2xl font-semibold mb-3" data-fr="Fermeture des Fêtes" data-en="Holiday closure">Fermeture des Fêtes</h3>
+        <p class="text-sm" data-fr="Fermé du 23 décembre 2026 au 13 janvier 2027 inclus. Reprise des heures régulières le 14 janvier." data-en="Closed December 23, 2026 – January 13, 2027 inclusive. Regular hours resume January 14.">Fermé du 23 décembre 2026 au 13 janvier 2027 inclus. Reprise des heures régulières le 14 janvier.</p>
       </div>
       <div class="grid md:grid-cols-2 gap-10 items-stretch">
         <div class="bg-white rounded-2xl border border-gold/20 shadow-sm p-8 flex flex-col justify-between">
@@ -323,7 +314,7 @@
                 <tr><td class="py-2" data-fr="Samedi – Dimanche" data-en="Saturday – Sunday">Samedi – Dimanche</td><td class="py-2 text-right" data-fr="10 h – 17 h" data-en="10 AM – 5 PM">10 h – 17 h</td></tr>
               </tbody>
             </table>
-            <p class="mt-4 text-sm text-ink/70" data-fr="Exception : ouvert les 21 et 22 décembre 2026. Fermé du 23 décembre 2026 au 13 janvier 2027 inclus; reprise le 14 janvier." data-en="Exception: open December 21–22, 2026. Closed December 23, 2026 – January 13, 2027 inclusive; regular hours resume January 14.">Exception : ouvert les 21 et 22 décembre 2026. Fermé du 23 décembre 2026 au 13 janvier 2027 inclus; reprise le 14 janvier.</p>
+            <p class="mt-4 text-sm text-ink/70" data-fr="Fermeture des Fêtes : fermé du 23 décembre 2026 au 13 janvier 2027 inclus; reprise le 14 janvier." data-en="Holiday closure: closed December 23, 2026 – January 13, 2027 inclusive; regular hours resume January 14.">Fermeture des Fêtes : fermé du 23 décembre 2026 au 13 janvier 2027 inclus; reprise le 14 janvier.</p>
           </div>
           <div class="mt-8 space-y-3 text-sm">
             <p class="flex gap-3"><span class="text-gold">📍</span><a class="hover:text-wine" href="https://maps.google.com/?q=105+rue+Principale,+Gatineau,+QC+J9H+3L9" target="_blank" rel="noopener">105, rue Principale, Gatineau (secteur Aylmer), QC J9H 3L9</a></p>
@@ -362,13 +353,6 @@
     const announcementText = document.getElementById('site-announcement-text');
     const announcementClose = document.getElementById('site-announcement-close');
     const announcements = [
-      {
-        id: 'holiday-hours-2026',
-        startDate: '2026-12-20',
-        endDate: '2026-12-22',
-        fr: 'Heures des Fêtes : ouvert les 21–22 déc. (10 h–17 h). Fermé du 23 déc. au 13 janv. inclus.',
-        en: 'Holiday Hours: Open Dec 21–22 (10 AM–5 PM). Closed Dec 23–Jan 13 inclusive.'
-      },
       {
         id: 'holiday-closure-2026',
         startDate: '2026-12-23',
