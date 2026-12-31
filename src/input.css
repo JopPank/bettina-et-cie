@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(4.5rem + var(--announcement-height, 0px));
+  }
+
+  body {
+    font-family: 'Jost', sans-serif;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+}
+
+.hero-img {
+  background-image:
+    linear-gradient(to bottom, rgba(42, 24, 18, 0.6), rgba(42, 24, 18, 0.45) 55%, rgba(42, 24, 18, 0.8)),
+    url('images/bettina-basket-hero.webp');
+  background-size: cover;
+  background-position: center 55%;
+  padding-top: calc(4rem + var(--announcement-height, 0px));
+}
+
+.divider-leaf::before,
+.divider-leaf::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.35;
+}
